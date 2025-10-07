@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <!-- Tus colores originales -->
+    <color name="blueprusia">#13293D</color>
+    <color name="lapislazuli">#006494</color>
+    <color name="ceruleo">#247BA4</color>
+    <color name="azulceleste">#1B98E0</color>
+    <color name="aliciaazul">#E8F1F2</color>
+
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="primary_container_light">#4A9AB8</color>
+    <color name="secondary_container_light">#A8D5E2</color>
+    <color name="tertiary_container_light">#B3E5FC</color>
 </resources>

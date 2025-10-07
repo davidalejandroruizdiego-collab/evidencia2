@@ -1,7 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Actividad8" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+    <style name="Theme.actividad8" parent="Theme.Material3.DayNight.NoActionBar">
+
+
+        <item name="colorPrimary">@color/lapislazuli</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#FF4A9AB8</item>
+        <item name="colorOnPrimaryContainer">@color/lapislazuli</item>
+
+
+        <item name="colorSecondary">@color/ceruleo</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#FFA8D5E2</item>
+        <item name="colorOnSecondaryContainer">@color/ceruleo</item>
+
+
+        <item name="colorTertiary">@color/azulceleste</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">#FFB3E5FC</item>
+        <item name="colorOnTertiaryContainer">@color/azulceleste</item>
+
+
+        <item name="android:colorBackground">@color/blueprusia</item>
+        <item name="colorSurface">@color/blueprusia</item>
+        <item name="colorOnSurface">@color/white</item>
+
+
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+
+
+        <item name="android:statusBarColor" tools:targetApi="l">@color/blueprusia</item>
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/blueprusia</item>
+
     </style>
 </resources>

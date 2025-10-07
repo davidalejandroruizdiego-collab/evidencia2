@@ -1,9 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Actividad8" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+
+    <style name="TextAppearance.actividad8.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:textColor">@color/blueprusia</item>
     </style>
 
-    <style name="Theme.Actividad8" parent="Base.Theme.Actividad8" />
+    <style name="TextAppearance.actividad8.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textColor">@color/lapislazuli</item>
+    </style>
+
+    <style name="TextAppearance.actividad8.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:textColor">@color/ceruleo</item>
+    </style>
+
+
+    <style name="Theme.actividad8" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/lapislazuli</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_container_light</item>
+        <item name="colorOnPrimaryContainer">@color/lapislazuli</item>
+
+        <item name="colorSecondary">@color/ceruleo</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/secondary_container_light</item>
+        <item name="colorOnSecondaryContainer">@color/ceruleo</item>
+
+        <item name="colorTertiary">@color/azulceleste</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container_light</item>
+        <item name="colorOnTertiaryContainer">@color/azulceleste</item>
+
+        <item name="android:colorBackground">@color/aliciaazul</item>
+        <item name="colorSurface">@color/aliciaazul</item>
+        <item name="colorOnSurface">@color/blueprusia</item>
+
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+
+        <item name="android:statusBarColor" tools:targetApi="l">@color/lapislazuli</item>
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/lapislazuli</item>
+
+
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.actividad8.BodyLarge</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.actividad8.HeadlineSmall</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.actividad8.LabelMedium</item>
+
+    </style>
 </resources>
