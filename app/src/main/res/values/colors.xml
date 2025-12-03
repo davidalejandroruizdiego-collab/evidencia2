@@ -12,4 +12,6 @@
     <color name="primary_container_light">#4A9AB8</color>
     <color name="secondary_container_light">#A8D5E2</color>
     <color name="tertiary_container_light">#B3E5FC</color>
+    <color name="secondary_green">#225406</color>
+    <color name="accent_red">#7E0A03</color>
 </resources>

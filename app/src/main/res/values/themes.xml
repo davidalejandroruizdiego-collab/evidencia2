@@ -8,6 +8,13 @@
         <item name="android:textColor">@color/blueprusia</item>
     </style>
 
+    <style name="CustomButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+
     <style name="TextAppearance.actividad8.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
         <item name="android:fontFamily">@font/susemono_variablefont_wght</item>
         <item name="android:fontWeight">700</item>
